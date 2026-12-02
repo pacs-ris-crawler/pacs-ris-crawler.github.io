@@ -1,479 +1,354 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Web application" href="../web/modules.html"><link rel="prev" title="Crawler" href="modules.html">
 
-
-<!DOCTYPE html>
-<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
-<head>
-  <meta charset="utf-8">
-  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <title>crawler package &mdash; PACS-RIS Crawler 1.0a documentation</title>
-  
-
-  
-  
-  
-  
-
-  
-  <script type="text/javascript" src="../_static/js/modernizr.min.js"></script>
-  
+    <!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
+        <title>Crawler source map - PACS-RIS Crawler</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/site.css?v=566acaf6" />
     
-      <script type="text/javascript" id="documentation_options" data-url_root="../" src="../_static/documentation_options.js"></script>
-        <script type="text/javascript" src="../_static/jquery.js"></script>
-        <script type="text/javascript" src="../_static/underscore.js"></script>
-        <script type="text/javascript" src="../_static/doctools.js"></script>
-        <script type="text/javascript" src="../_static/language_data.js"></script>
-    
-    <script type="text/javascript" src="../_static/js/theme.js"></script>
-
     
 
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #075b52;
+  --color-brand-content: #075b52;
+  --color-background-secondary: #f2f6f4;
   
-  <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
-  <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
-    <link rel="index" title="Index" href="../genindex.html" />
-    <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="mova" href="../receiver/modules.html" />
-    <link rel="prev" title="crawler" href="modules.html" /> 
-</head>
-
-<body class="wy-body-for-nav">
-
-   
-  <div class="wy-grid-for-nav">
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #81decb;
+  --color-brand-content: #81decb;
+  --color-background-secondary: #142323;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #81decb;
+  --color-brand-content: #81decb;
+  --color-background-secondary: #142323;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
     
-    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
-      <div class="wy-side-scroll">
-        <div class="wy-side-nav-search" >
-          
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
 
-          
-            <a href="../index.html" class="icon icon-home"> PACS-RIS Crawler
-          
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
 
-          
-          </a>
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 
-          
-            
-            
-          
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
 
-          
-<div role="search">
-  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
-    <input type="hidden" name="check_keywords" value="yes" />
-    <input type="hidden" name="area" value="default" />
-  </form>
-</div>
 
-          
-        </div>
 
-        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
-          
-            
-            
-              
-            
-            
-              <p class="caption"><span class="caption-text">User Guide</span></p>
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">PACS-RIS Crawler</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  
+  <span class="sidebar-brand-text">PACS-RIS Crawler</span>
+  
+</a><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <p class="caption" role="heading"><span class="caption-text">User guide</span></p>
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="../intro.html">What is the Pacs-Ris Crawler?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../overview.html">Systems overview</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../install.html">Installation guide</a></li>
 </ul>
-<p class="caption"><span class="caption-text">Developer Information</span></p>
+<p class="caption" role="heading"><span class="caption-text">Research</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../publication.html">Publication</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Development</span></p>
 <ul class="current">
-<li class="toctree-l1 current"><a class="reference internal" href="../modules.html">Code Documentation</a><ul class="current">
-<li class="toctree-l2 current"><a class="reference internal" href="modules.html">crawler</a><ul class="current">
-<li class="toctree-l3 current"><a class="current reference internal" href="#">crawler package</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="#submodules">Submodules</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#module-crawler.app">crawler.app module</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#module-crawler.command">crawler.command module</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#module-crawler.config">crawler.config module</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#module-crawler.convert">crawler.convert module</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#module-crawler.dicom">crawler.dicom module</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#module-crawler.executor">crawler.executor module</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#module-crawler.query">crawler.query module</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#module-crawler.writer">crawler.writer module</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#module-crawler">Module contents</a></li>
+<li class="toctree-l1 current has-children"><a class="reference internal" href="../modules.html">Developer guide</a><input aria-label="Toggle navigation of Developer guide" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2 current has-children"><a class="reference internal" href="modules.html">Crawler</a><input aria-label="Toggle navigation of Crawler" checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Crawler source map</a></li>
 </ul>
 </li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../web/modules.html">Web application</a><input aria-label="Toggle navigation of Web application" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../web/meta.html">Web app source map</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../receiver/modules.html">mova</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../web/modules.html">meta</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../receiver/modules.html">Receiver</a><input aria-label="Toggle navigation of Receiver" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../receiver/mova.html">Receiver source map</a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
 
-            
-          
-        </div>
+</div>
+</div>
+
       </div>
-    </nav>
-
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
-
-      
-      <nav class="wy-nav-top" aria-label="top navigation">
-        
-          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-          <a href="../index.html">PACS-RIS Crawler</a>
-        
-      </nav>
-
-
-      <div class="wy-nav-content">
-        
-        <div class="rst-content">
-        
-          
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div role="navigation" aria-label="breadcrumbs navigation">
-
-  <ul class="wy-breadcrumbs">
-    
-      <li><a href="../index.html">Docs</a> &raquo;</li>
-        
-          <li><a href="../modules.html">Code Documentation</a> &raquo;</li>
-        
-          <li><a href="modules.html">crawler</a> &raquo;</li>
-        
-      <li>crawler package</li>
-    
-    
-      <li class="wy-breadcrumbs-aside">
-        
-            
-            <a href="../_sources/crawler/crawler.rst.txt" rel="nofollow"> View page source</a>
-          
-        
-      </li>
-    
-  </ul>
-
-  
-  <hr/>
-</div>
-          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
-           <div itemprop="articleBody">
-            
-  <div class="section" id="crawler-package">
-<h1>crawler package<a class="headerlink" href="#crawler-package" title="Permalink to this headline">¶</a></h1>
-<div class="section" id="submodules">
-<h2>Submodules<a class="headerlink" href="#submodules" title="Permalink to this headline">¶</a></h2>
-</div>
-<div class="section" id="module-crawler.app">
-<span id="crawler-app-module"></span><h2>crawler.app module<a class="headerlink" href="#module-crawler.app" title="Permalink to this headline">¶</a></h2>
-<dl class="function">
-<dt id="crawler.app.acc">
-<code class="sig-prename descclassname">crawler.app.</code><code class="sig-name descname">acc</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/app.html#acc"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.app.acc" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.app.batch">
-<code class="sig-prename descclassname">crawler.app.</code><code class="sig-name descname">batch</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/app.html#batch"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.app.batch" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.app.debug">
-<code class="sig-prename descclassname">crawler.app.</code><code class="sig-name descname">debug</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/app.html#debug"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.app.debug" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.app.execute">
-<code class="sig-prename descclassname">crawler.app.</code><code class="sig-name descname">execute</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/app.html#execute"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.app.execute" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.app.main">
-<code class="sig-prename descclassname">crawler.app.</code><code class="sig-name descname">main</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/app.html#main"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.app.main" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.app.search">
-<code class="sig-prename descclassname">crawler.app.</code><code class="sig-name descname">search</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/app.html#search"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.app.search" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.app.to_date">
-<code class="sig-prename descclassname">crawler.app.</code><code class="sig-name descname">to_date</code><span class="sig-paren">(</span><em class="sig-param">date_as_int</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/app.html#to_date"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.app.to_date" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.app.upload">
-<code class="sig-prename descclassname">crawler.app.</code><code class="sig-name descname">upload</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/app.html#upload"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.app.upload" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-</div>
-<div class="section" id="module-crawler.command">
-<span id="crawler-command-module"></span><h2>crawler.command module<a class="headerlink" href="#module-crawler.command" title="Permalink to this headline">¶</a></h2>
-<dl class="function">
-<dt id="crawler.command.accs_per_day">
-<code class="sig-prename descclassname">crawler.command.</code><code class="sig-name descname">accs_per_day</code><span class="sig-paren">(</span><em class="sig-param">configuration</em>, <em class="sig-param">day</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/command.html#accs_per_day"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.command.accs_per_day" title="Permalink to this definition">¶</a></dt>
-<dd><p>Query for all studyinstanceuids for a given day.</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.command.add_day">
-<code class="sig-prename descclassname">crawler.command.</code><code class="sig-name descname">add_day</code><span class="sig-paren">(</span><em class="sig-param">query</em>, <em class="sig-param">day</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/command.html#add_day"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.command.add_day" title="Permalink to this definition">¶</a></dt>
-<dd><p>Adds the StudyDate and SeriesDate to the query.</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.command.add_day_range">
-<code class="sig-prename descclassname">crawler.command.</code><code class="sig-name descname">add_day_range</code><span class="sig-paren">(</span><em class="sig-param">query</em>, <em class="sig-param">from_day</em>, <em class="sig-param">to_day</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/command.html#add_day_range"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.command.add_day_range" title="Permalink to this definition">¶</a></dt>
-<dd><p>Limit by a day range</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.command.add_modality">
-<code class="sig-prename descclassname">crawler.command.</code><code class="sig-name descname">add_modality</code><span class="sig-paren">(</span><em class="sig-param">query</em>, <em class="sig-param">modality</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/command.html#add_modality"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.command.add_modality" title="Permalink to this definition">¶</a></dt>
-<dd><p>Adds the modality to the query.</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.command.add_study_description">
-<code class="sig-prename descclassname">crawler.command.</code><code class="sig-name descname">add_study_description</code><span class="sig-paren">(</span><em class="sig-param">query</em>, <em class="sig-param">study_description</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/command.html#add_study_description"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.command.add_study_description" title="Permalink to this definition">¶</a></dt>
-<dd><p>Search only for specific  study descriptions</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.command.add_study_uid">
-<code class="sig-prename descclassname">crawler.command.</code><code class="sig-name descname">add_study_uid</code><span class="sig-paren">(</span><em class="sig-param">query</em>, <em class="sig-param">study_uid</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/command.html#add_study_uid"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.command.add_study_uid" title="Permalink to this definition">¶</a></dt>
-<dd><p>Limit by Accession Number with StudyInstanceUID</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.command.add_time">
-<code class="sig-prename descclassname">crawler.command.</code><code class="sig-name descname">add_time</code><span class="sig-paren">(</span><em class="sig-param">query</em>, <em class="sig-param">time</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/command.html#add_time"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.command.add_time" title="Permalink to this definition">¶</a></dt>
-<dd><p>Adds the Series time to the query.</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.command.basic_query">
-<code class="sig-prename descclassname">crawler.command.</code><code class="sig-name descname">basic_query</code><span class="sig-paren">(</span><em class="sig-param">configuration</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/command.html#basic_query"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.command.basic_query" title="Permalink to this definition">¶</a></dt>
-<dd><p>Returns a basic findscu command with no query parameters set.</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.command.study_uid_query">
-<code class="sig-prename descclassname">crawler.command.</code><code class="sig-name descname">study_uid_query</code><span class="sig-paren">(</span><em class="sig-param">configuration</em>, <em class="sig-param">accession_number</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/command.html#study_uid_query"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.command.study_uid_query" title="Permalink to this definition">¶</a></dt>
-<dd><p>It is not possible to query by accession number therefore we need
-to first fetch the studyinstanceuid.</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.command.year_start_end">
-<code class="sig-prename descclassname">crawler.command.</code><code class="sig-name descname">year_start_end</code><span class="sig-paren">(</span><em class="sig-param">year</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/command.html#year_start_end"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.command.year_start_end" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-</div>
-<div class="section" id="module-crawler.config">
-<span id="crawler-config-module"></span><h2>crawler.config module<a class="headerlink" href="#module-crawler.config" title="Permalink to this headline">¶</a></h2>
-<dl class="function">
-<dt id="crawler.config.get_report_show_url">
-<code class="sig-prename descclassname">crawler.config.</code><code class="sig-name descname">get_report_show_url</code><span class="sig-paren">(</span><em class="sig-param">file='config.ini'</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/config.html#get_report_show_url"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.config.get_report_show_url" title="Permalink to this definition">¶</a></dt>
-<dd><p>Reads the configuration from the config.ini file
-:param file: config file name (optional, default=’config.ini’)
-:return: str: report settings</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.config.get_solr_upload_url">
-<code class="sig-prename descclassname">crawler.config.</code><code class="sig-name descname">get_solr_upload_url</code><span class="sig-paren">(</span><em class="sig-param">file='config.ini'</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/config.html#get_solr_upload_url"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.config.get_solr_upload_url" title="Permalink to this definition">¶</a></dt>
-<dd><p>Reads the configuration from the config.ini file
-:param file: config file name (optional, default=’config.ini’)
-:return: str: solr settings</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.config.pacs_settings">
-<code class="sig-prename descclassname">crawler.config.</code><code class="sig-name descname">pacs_settings</code><span class="sig-paren">(</span><em class="sig-param">config</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/config.html#pacs_settings"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.config.pacs_settings" title="Permalink to this definition">¶</a></dt>
-<dd><p>Reads the configuration from the default flask instance folder
-:param PACS configuration
-:return: str: PACS settings</p>
-</dd></dl>
-
-</div>
-<div class="section" id="module-crawler.convert">
-<span id="crawler-convert-module"></span><h2>crawler.convert module<a class="headerlink" href="#module-crawler.convert" title="Permalink to this headline">¶</a></h2>
-<p>This file contains the locic associated with the tasks
-in the file ‘ris_pacs_merge_upload.py’</p>
-<dl class="function">
-<dt id="crawler.convert.add_child">
-<code class="sig-prename descclassname">crawler.convert.</code><code class="sig-name descname">add_child</code><span class="sig-paren">(</span><em class="sig-param">parent</em>, <em class="sig-param">entry</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/convert.html#add_child"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.convert.add_child" title="Permalink to this definition">¶</a></dt>
-<dd><p>add child entry</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.convert.convert_pacs_file">
-<code class="sig-prename descclassname">crawler.convert.</code><code class="sig-name descname">convert_pacs_file</code><span class="sig-paren">(</span><em class="sig-param">json_in</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/convert.html#convert_pacs_file"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.convert.convert_pacs_file" title="Permalink to this definition">¶</a></dt>
-<dd><p>Convert: pacs_date.json -&gt; pacs_convert_date.json
-The converted file contains only one entry per accession number
-structured into one parent and one child for each series</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.convert.merge_pacs_ris">
-<code class="sig-prename descclassname">crawler.convert.</code><code class="sig-name descname">merge_pacs_ris</code><span class="sig-paren">(</span><em class="sig-param">pacs</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/convert.html#merge_pacs_ris"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.convert.merge_pacs_ris" title="Permalink to this definition">¶</a></dt>
-<dd><p>Insert ris report into converted pacs json file</p>
-</dd></dl>
-
-</div>
-<div class="section" id="module-crawler.dicom">
-<span id="crawler-dicom-module"></span><h2>crawler.dicom module<a class="headerlink" href="#module-crawler.dicom" title="Permalink to this headline">¶</a></h2>
-<p>A simple regex based parser for DICOM (DCMTK output to be more precise).</p>
-<dl class="function">
-<dt id="crawler.dicom.get_results">
-<code class="sig-prename descclassname">crawler.dicom.</code><code class="sig-name descname">get_results</code><span class="sig-paren">(</span><em class="sig-param">strings: List[str]</em><span class="sig-paren">)</span> &#x2192; List[Dict[str, str]]<a class="reference internal" href="../_modules/crawler/dicom.html#get_results"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.dicom.get_results" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get list of results found. A single result is a dictionary
-where the keys are the DICOM tags and the value is the DICOM value.
-:param strings: list of strings
-:return: list of results (result is a dictionary)</p>
-</dd></dl>
-
-</div>
-<div class="section" id="module-crawler.executor">
-<span id="crawler-executor-module"></span><h2>crawler.executor module<a class="headerlink" href="#module-crawler.executor" title="Permalink to this headline">¶</a></h2>
-<dl class="function">
-<dt id="crawler.executor.run">
-<code class="sig-prename descclassname">crawler.executor.</code><code class="sig-name descname">run</code><span class="sig-paren">(</span><em class="sig-param">query: str</em><span class="sig-paren">)</span> &#x2192; Tuple[List[Dict[str, str]], int]<a class="reference internal" href="../_modules/crawler/executor.html#run"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.executor.run" title="Permalink to this definition">¶</a></dt>
-<dd><p>Executes a findscu query and parses the result
-:param query: findscu query
-:return: a tuple where the first value is a list of DICOM tags and values
-and second value is result size</p>
-</dd></dl>
-
-</div>
-<div class="section" id="module-crawler.query">
-<span id="crawler-query-module"></span><h2>crawler.query module<a class="headerlink" href="#module-crawler.query" title="Permalink to this headline">¶</a></h2>
-<dl class="function">
-<dt id="crawler.query.get_months_of_year">
-<code class="sig-prename descclassname">crawler.query.</code><code class="sig-name descname">get_months_of_year</code><span class="sig-paren">(</span><em class="sig-param">year: str</em><span class="sig-paren">)</span> &#x2192; List[Dict[str, str]]<a class="reference internal" href="../_modules/crawler/query.html#get_months_of_year"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.query.get_months_of_year" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.query.query_accession_number">
-<code class="sig-prename descclassname">crawler.query.</code><code class="sig-name descname">query_accession_number</code><span class="sig-paren">(</span><em class="sig-param">config</em>, <em class="sig-param">study_uid</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/query.html#query_accession_number"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.query.query_accession_number" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.query.query_day">
-<code class="sig-prename descclassname">crawler.query.</code><code class="sig-name descname">query_day</code><span class="sig-paren">(</span><em class="sig-param">config</em>, <em class="sig-param">day: str</em><span class="sig-paren">)</span> &#x2192; List[Dict[str, str]]<a class="reference internal" href="../_modules/crawler/query.html#query_day"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.query.query_day" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.query.query_day_accs">
-<code class="sig-prename descclassname">crawler.query.</code><code class="sig-name descname">query_day_accs</code><span class="sig-paren">(</span><em class="sig-param">config</em>, <em class="sig-param">day</em><span class="sig-paren">)</span> &#x2192; List[Dict[str, str]]<a class="reference internal" href="../_modules/crawler/query.html#query_day_accs"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.query.query_day_accs" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.query.query_day_extended">
-<code class="sig-prename descclassname">crawler.query.</code><code class="sig-name descname">query_day_extended</code><span class="sig-paren">(</span><em class="sig-param">config</em>, <em class="sig-param">mod: str</em>, <em class="sig-param">day: datetime.datetime</em>, <em class="sig-param">time_range: str</em><span class="sig-paren">)</span> &#x2192; List[Dict[str, str]]<a class="reference internal" href="../_modules/crawler/query.html#query_day_extended"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.query.query_day_extended" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.query.query_for_study_uid">
-<code class="sig-prename descclassname">crawler.query.</code><code class="sig-name descname">query_for_study_uid</code><span class="sig-paren">(</span><em class="sig-param">config</em>, <em class="sig-param">accession_number</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/query.html#query_for_study_uid"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.query.query_for_study_uid" title="Permalink to this definition">¶</a></dt>
-<dd><p>There could be different study_uids for a single accession number.
-An example would be GRASP sequences.</p>
-</dd></dl>
-
-<dl class="function">
-<dt id="crawler.query.query_month">
-<code class="sig-prename descclassname">crawler.query.</code><code class="sig-name descname">query_month</code><span class="sig-paren">(</span><em class="sig-param">config</em>, <em class="sig-param">year_month: str</em><span class="sig-paren">)</span> &#x2192; List[Dict[str, str]]<a class="reference internal" href="../_modules/crawler/query.html#query_month"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.query.query_month" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.query.query_study_description">
-<code class="sig-prename descclassname">crawler.query.</code><code class="sig-name descname">query_study_description</code><span class="sig-paren">(</span><em class="sig-param">config</em>, <em class="sig-param">study_description</em>, <em class="sig-param">from_date</em>, <em class="sig-param">to_date</em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/crawler/query.html#query_study_description"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.query.query_study_description" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-</div>
-<div class="section" id="module-crawler.writer">
-<span id="crawler-writer-module"></span><h2>crawler.writer module<a class="headerlink" href="#module-crawler.writer" title="Permalink to this headline">¶</a></h2>
-<dl class="function">
-<dt id="crawler.writer.write_file">
-<code class="sig-prename descclassname">crawler.writer.</code><code class="sig-name descname">write_file</code><span class="sig-paren">(</span><em class="sig-param">results: List[Dict[str, str]], filename: str</em><span class="sig-paren">)</span> &#x2192; str<a class="reference internal" href="../_modules/crawler/writer.html#write_file"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.writer.write_file" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="function">
-<dt id="crawler.writer.write_results">
-<code class="sig-prename descclassname">crawler.writer.</code><code class="sig-name descname">write_results</code><span class="sig-paren">(</span><em class="sig-param">results: List[Dict[str, str]], month: str, day: str, mod: str</em><span class="sig-paren">)</span> &#x2192; str<a class="reference internal" href="../_modules/crawler/writer.html#write_results"><span class="viewcode-link">[source]</span></a><a class="headerlink" href="#crawler.writer.write_results" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-</div>
-<div class="section" id="module-crawler">
-<span id="module-contents"></span><h2>Module contents<a class="headerlink" href="#module-crawler" title="Permalink to this headline">¶</a></h2>
-</div>
-</div>
-
-
-           </div>
-           
-          </div>
-          <footer>
-  
-    <div class="rst-footer-buttons" role="navigation" aria-label="footer navigation">
-      
-        <a href="../receiver/modules.html" class="btn btn-neutral float-right" title="mova" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right"></span></a>
-      
-      
-        <a href="modules.html" class="btn btn-neutral float-left" title="crawler" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left"></span> Previous</a>
       
     </div>
-  
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          
 
-  <hr/>
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="crawler-source-map">
+<h1>Crawler source map<a class="headerlink" href="#crawler-source-map" title="Link to this heading">¶</a></h1>
+<section id="querying-pacs">
+<h2>Querying PACS<a class="headerlink" href="#querying-pacs" title="Link to this heading">¶</a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">command.py</span></code> builds DCMTK C-FIND commands, <code class="docutils literal notranslate"><span class="pre">dicom.py</span></code> parses results, and
+<code class="docutils literal notranslate"><span class="pre">query.py</span></code> looks up studies and series. Accession-based indexing and prefetch
+start in <code class="docutils literal notranslate"><span class="pre">accession.py</span></code> and <code class="docutils literal notranslate"><span class="pre">ris_pacs_merge_upload.py</span></code>.</p>
+</section>
+<section id="building-the-index">
+<h2>Building the index<a class="headerlink" href="#building-the-index" title="Link to this heading">¶</a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">convert.py</span></code> groups PACS metadata into study documents with nested series and
+merges in RIS reports. <code class="docutils literal notranslate"><span class="pre">writer.py</span></code> writes intermediate query results.</p>
+<p><a class="reference external" href="https://github.com/pacs-ris-crawler/pacs-ris-crawler/tree/HEAD/crawler/crawler">Browse the crawler package</a></p>
+</section>
+</section>
 
-  <div role="contentinfo">
-    <p>
-        &copy; Copyright 2019, Joshy Cyriac
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="../web/modules.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">Web application</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="modules.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">Crawler</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            <div class="icons">
+              <a class="muted-link github-link" href="https://github.com/pacs-ris-crawler/pacs-ris-crawler" aria-label="GitHub">GitHub</a>
+              
+            </div>
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Crawler source map</a><ul>
+<li><a class="reference internal" href="#querying-pacs">Querying PACS</a></li>
+<li><a class="reference internal" href="#building-the-index">Building the index</a></li>
+</ul>
+</li>
+</ul>
 
-    </p>
-  </div>
-  Built with <a href="http://sphinx-doc.org/">Sphinx</a> using a <a href="https://github.com/rtfd/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>. 
-
-</footer>
-
+          </div>
         </div>
       </div>
-
-    </section>
-
+      
+      
+    </aside>
   </div>
-  
-
-
-  <script type="text/javascript">
-      jQuery(function () {
-          SphinxRtdTheme.Navigation.enable(true);
-      });
-  </script>
-
-  
-  
-    
-   
-
-</body>
+</div><script src="../_static/documentation_options.js?v=5929fcd5"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    </body>
 </html>
